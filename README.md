@@ -1,33 +1,51 @@
-## 📸 Captures d'exécution
+# Java CI Pipeline with Jenkins
 
-### ✅ Authentification via ngrok
-![](captures/ngrok_token.png)
+## Project Overview
 
-### ✅ Lien de Redirection
-![](captures/ngrok.png)
+This project implements a Continuous Integration (CI) pipeline
+for a Java application using Jenkins, Maven and GitHub Webhooks.
 
-### ✅ Création de webhook sur github
-![](captures/webhook_config.png)
+The pipeline automates source code retrieval, compilation,
+unit testing and packaging whenever changes are pushed
+to the GitHub repository.
 
-### ✅ Vérifie le mapping dans GitHub
-![](captures/webhook.png)
+## Technologies Used
 
-### ✅Installation de pluging Github Integration
-![](captures/plugin.png)
+- Java 21
+- Maven
+- Jenkins
+- JUnit 5
+- Git and GitHub
+- GitHub Webhooks
+- ngrok
 
-### ✅ Vérifier le Listener côté Jenkins
-![](captures/System_log.png)
+## Pipeline Stages
 
-### ✅ Creation d'un Multibranch PipeLine
-![](captures/Multibranch_pipeline.png)
+| Stage | Description |
+|-------|-------------|
+| Checkout | Retrieve source code from GitHub |
+| Build | Compile the Java application |
+| Test | Execute automated JUnit tests |
+| Package | Generate the application artifact |
 
-### ✅ Configuration du Multibranch PipeLine
+## Configuration and Execution
 
-![](captures/pipeline-config.png)
+### 1. GitHub Webhook Configuration
 
-![](captures/pipeline-config2.png)
+![Webhook Configuration](captures/webhook_config.png)
 
-### Resultat 
-![](captures/result.png)
----
+### 2. GitHub Webhook Verification
+
+![Webhook Verification](captures/webhook.png)
+
+### 3. Jenkins Multibranch Pipeline Configuration
+
+![Pipeline Configuration](captures/pipeline-config.png)
+
+![Pipeline Configuration Details](captures/pipeline-config2.png)
+
+### 4. Pipeline Execution Results
+
+![Pipeline Results](captures/result.png)
+
 
